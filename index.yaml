@@ -2,8 +2,18 @@ apiVersion: v1
 entries:
   jpo-api:
   - apiVersion: v2
+    appVersion: 25.0.13
+    created: "2026-12-15T22:42:16.781266776+01:00"
+    description: A Helm chart for Kubernetes
+    digest: e5f70b08c95ca3bda3189e3d84567f768ea21e70722dfc951b900afec8016935
+    name: jpo-api
+    type: application
+    urls:
+    - https://richardeigenmann.github.io/JPO/jpo-api-25.0.13.tgz
+    version: 25.0.13
+  - apiVersion: v2
     appVersion: 25.0.12
-    created: "2026-12-15T22:20:28.212093553+01:00"
+    created: "2026-12-15T22:42:16.780227863+01:00"
     description: A Helm chart for Kubernetes
     digest: 769d4629fd45f711d92b907dbbe414c5197cb6a6c20e94cf29cf4e0cb4e8e4fa
     name: jpo-api
@@ -13,7 +23,7 @@ entries:
     version: 25.0.12
   - apiVersion: v2
     appVersion: 25.0.11
-    created: "2026-12-15T22:20:28.210337466+01:00"
+    created: "2026-12-15T22:42:16.779034638+01:00"
     description: A Helm chart for Kubernetes
     digest: bc6996cdae6ba38beb2d9a5c4e3f914d41f907809863a31de0a1136a5899bbb8
     name: jpo-api
@@ -23,7 +33,7 @@ entries:
     version: 25.0.11
   - apiVersion: v2
     appVersion: 25.0.10
-    created: "2026-12-15T22:20:28.208006474+01:00"
+    created: "2026-12-15T22:42:16.776479684+01:00"
     description: A Helm chart for Kubernetes
     digest: 3c772cc9cbd5aae6a5a7b285fe8a8723880b8a41d97555976ef4c6050fa707ce
     name: jpo-api
@@ -33,7 +43,7 @@ entries:
     version: 25.0.10
   - apiVersion: v2
     appVersion: 25.0.9
-    created: "2026-12-15T22:20:28.214739913+01:00"
+    created: "2026-12-15T22:42:16.782357085+01:00"
     description: A Helm chart for Kubernetes
     digest: 877cbf39a2e4c21314eda743fd2197f51ad106e1aa1626ce332656d11c585468
     name: jpo-api
@@ -43,7 +53,7 @@ entries:
     version: 25.0.9
   - apiVersion: v2
     appVersion: "0.25"
-    created: "2026-12-15T22:20:28.206585765+01:00"
+    created: "2026-12-15T22:42:16.775576301+01:00"
     description: A Helm chart for Kubernetes
     digest: cade77e097f48bc4ad0e54eed837e85488561cccc12e29198ddd26739f263615
     name: jpo-api
@@ -51,4 +61,4 @@ entries:
     urls:
     - https://richardeigenmann.github.io/JPO/jpo-api-0.25.tgz
     version: "0.25"
-generated: "2026-12-15T22:20:28.205631972+01:00"
+generated: "2026-12-15T22:42:16.77478875+01:00"
